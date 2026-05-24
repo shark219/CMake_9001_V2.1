@@ -1,0 +1,16 @@
+﻿{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "linux-arm-debug",
+      "displayName": "Linux ARM Debug",
+      "description": "Build for ARM target using the Linaro toolchain.",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      },
+      "toolchainFile": "${sourceDir}/cmake/arm.toolchain.cmake" // <-- 核心配置！
+    }
+  ]
+}
